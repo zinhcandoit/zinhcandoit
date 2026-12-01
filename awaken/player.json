@@ -93,7 +93,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 39
+      "value": 38
     },
     {
       "id": "raider",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -406,5 +411,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-29T23:05:53.364Z"
+  "syncedAt": "2026-12-01T07:42:06.385Z"
 }
