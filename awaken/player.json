@@ -2,20 +2,20 @@
   "login": "zinhcandoit",
   "level": 7,
   "overall": "C",
-  "overallPercentile": 0.6945259954475043,
+  "overallPercentile": 0.6965878460721104,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
     "element": "Arcane",
-    "from": "Jupyter Notebook"
+    "from": "Python"
   },
   "title": "Polyglot",
   "stats": [
     {
       "code": "STR",
-      "value": 328,
+      "value": 332,
       "rank": "A",
-      "percentile": 0.8891871507406556
+      "percentile": 0.8906620981561305
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 19,
+      "value": 20,
       "rank": "SS",
-      "percentile": 0.9921949796194564
+      "percentile": 0.9936494649840901
     },
     {
       "code": "LUK",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 328
+      "value": 332
     },
     {
       "id": "unbroken",
@@ -78,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 1,
-      "value": 27
+      "value": 26
     },
     {
       "id": "early-bird",
@@ -88,12 +88,12 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 26
+      "value": 28
     },
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 38
+      "value": 39
     },
     {
       "id": "raider",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 72
+      "value": 73
     },
     {
       "id": "daily-grinder",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 25
+      "value": 26
     },
     {
       "id": "boss-slayer",
@@ -168,7 +168,7 @@
     {
       "id": "escape-artist",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "collector",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 0,
@@ -412,12 +417,12 @@
     "perfectDays": 3,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 25,
+    "questsDone": 26,
     "bosses": [
       "2026-10-12",
       "2026-10-05"
     ],
-    "escapes": 1,
+    "escapes": 2,
     "kinds": [
       "contribute",
       "mp",
@@ -426,5 +431,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-04T23:52:11.594Z"
+  "syncedAt": "2026-12-05T23:11:36.117Z"
 }
