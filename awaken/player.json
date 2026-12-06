@@ -9,7 +9,7 @@
     "element": "Arcane",
     "from": "Python"
   },
-  "title": "Polyglot",
+  "title": "The Collector",
   "stats": [
     {
       "code": "STR",
@@ -48,7 +48,15 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-06T23:17:33.258Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -88,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 28
+      "value": 26
     },
     {
       "id": "gate-opener",
@@ -143,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 73
+      "value": 71
     },
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 3
+      "value": 4
     },
     {
       "id": "perfect-week",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 26
+      "value": 29
     },
     {
       "id": "boss-slayer",
@@ -172,12 +180,17 @@
     },
     {
       "id": "collector",
-      "tier": 1,
-      "value": 5
+      "tier": 2,
+      "value": 7
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-06",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-05",
         "cleared": 1,
@@ -414,10 +427,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 3,
-    "run": 0,
+    "perfectDays": 4,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 26,
+    "questsDone": 29,
     "bosses": [
       "2026-10-12",
       "2026-10-05"
@@ -428,8 +441,10 @@
       "mp",
       "streak",
       "average",
-      "commit"
+      "commit",
+      "weekend",
+      "three"
     ]
   },
-  "syncedAt": "2026-12-05T23:11:36.117Z"
+  "syncedAt": "2026-12-06T23:17:33.258Z"
 }
