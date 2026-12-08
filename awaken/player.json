@@ -1,8 +1,8 @@
 {
   "login": "zinhcandoit",
-  "level": 7,
+  "level": 8,
   "overall": "C",
-  "overallPercentile": 0.6965878460721104,
+  "overallPercentile": 0.7181534899730923,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 332,
+      "value": 359,
       "rank": "A",
-      "percentile": 0.8906620981561305
+      "percentile": 0.8998417888885751
     },
     {
       "code": "AGI",
-      "value": 2,
-      "rank": "C",
-      "percentile": 0.6757751394741894
+      "value": 9,
+      "rank": "B",
+      "percentile": 0.8086320323709035
     },
     {
       "code": "INT",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 20,
+      "value": 21,
       "rank": "SS",
-      "percentile": 0.9936494649840901
+      "percentile": 0.99480774096217
     },
     {
       "code": "LUK",
@@ -50,6 +50,48 @@
   ],
   "events": [
     {
+      "kind": "level",
+      "subject": "Level",
+      "from": "7",
+      "to": "8",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "AGI",
+      "from": "C",
+      "to": "B",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "pull-shark",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "quickdraw",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "yolo",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "raider",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-08T05:40:01.634Z"
+    },
+    {
       "kind": "achievement",
       "subject": "collector",
       "from": "1",
@@ -60,23 +102,23 @@
   "achievements": [
     {
       "id": "pull-shark",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "quickdraw",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 3
     },
     {
       "id": "yolo",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "relentless",
       "tier": 1,
-      "value": 332
+      "value": 359
     },
     {
       "id": "unbroken",
@@ -86,12 +128,12 @@
     {
       "id": "night-owl",
       "tier": 1,
-      "value": 26
+      "value": 27
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 7
+      "value": 6
     },
     {
       "id": "weekend-warrior",
@@ -105,8 +147,8 @@
     },
     {
       "id": "raider",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 7
     },
     {
       "id": "flawless",
@@ -151,7 +193,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 71
+      "value": 76
     },
     {
       "id": "daily-grinder",
@@ -186,6 +228,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 3,
@@ -428,7 +475,7 @@
       }
     ],
     "perfectDays": 4,
-    "run": 1,
+    "run": 0,
     "bestRun": 2,
     "questsDone": 29,
     "bosses": [
@@ -446,5 +493,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-06T23:17:33.258Z"
+  "syncedAt": "2026-12-08T05:40:01.634Z"
 }
