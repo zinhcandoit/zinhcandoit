@@ -90,13 +90,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-06T23:17:33.258Z"
     }
   ],
   "achievements": [
@@ -143,7 +136,7 @@
     {
       "id": "gate-opener",
       "tier": 2,
-      "value": 39
+      "value": 38
     },
     {
       "id": "raider",
@@ -228,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-13",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-12",
         "cleared": 0,
@@ -518,5 +516,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-13T06:50:34.364Z"
+  "syncedAt": "2026-12-14T07:01:30.013Z"
 }
