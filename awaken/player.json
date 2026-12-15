@@ -48,50 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "7",
-      "to": "8",
-      "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "AGI",
-      "from": "C",
-      "to": "B",
-      "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "pull-shark",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "quickdraw",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:40:01.634Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "raider",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-08T05:40:01.634Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -221,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-13",
         "cleared": 0,
@@ -516,5 +478,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-14T07:01:30.013Z"
+  "syncedAt": "2026-12-15T13:16:48.944Z"
 }
