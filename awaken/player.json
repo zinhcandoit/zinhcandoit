@@ -2,7 +2,7 @@
   "login": "zinhcandoit",
   "level": 8,
   "overall": "C",
-  "overallPercentile": 0.7218199971767801,
+  "overallPercentile": 0.722303179411473,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 379,
+      "value": 382,
       "rank": "A",
-      "percentile": 0.905871401253226
+      "percentile": 0.9067257351557529
     },
     {
       "code": "AGI",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 379
+      "value": 382
     },
     {
       "id": "unbroken",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 80
+      "value": 81
     },
     {
       "id": "daily-grinder",
@@ -166,12 +166,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 32
+      "value": 34
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 2
+      "value": 3
     },
     {
       "id": "escape-artist",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-17",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-16",
         "cleared": 3,
@@ -478,10 +483,11 @@
       }
     ],
     "perfectDays": 5,
-    "run": 1,
+    "run": 0,
     "bestRun": 2,
-    "questsDone": 32,
+    "questsDone": 34,
     "bosses": [
+      "2026-12-14",
       "2026-10-12",
       "2026-10-05"
     ],
@@ -496,5 +502,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-16T23:25:34.502Z"
+  "syncedAt": "2026-12-17T21:10:12.772Z"
 }
