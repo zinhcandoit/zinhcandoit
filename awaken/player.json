@@ -2,7 +2,7 @@
   "login": "zinhcandoit",
   "level": 8,
   "overall": "C",
-  "overallPercentile": 0.722303179411473,
+  "overallPercentile": 0.7196484323560017,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 22,
-      "rank": "SSS",
-      "percentile": 0.9957351112791684
+      "value": 21,
+      "rank": "SS",
+      "percentile": 0.99480774096217
     },
     {
       "code": "LUK",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "SSS",
+      "to": "SS",
+      "at": "2026-12-21T23:32:55.121Z"
+    },
     {
       "kind": "stat",
       "subject": "VIT",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 0,
@@ -480,11 +492,6 @@
         "date": "2026-10-08",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-07",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 5,
@@ -507,5 +514,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-20T20:34:09.651Z"
+  "syncedAt": "2026-12-21T23:32:55.121Z"
 }
