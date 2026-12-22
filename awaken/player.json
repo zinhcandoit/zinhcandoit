@@ -2,7 +2,7 @@
   "login": "zinhcandoit",
   "level": 8,
   "overall": "C",
-  "overallPercentile": 0.7196484323560017,
+  "overallPercentile": 0.7190097327822781,
   "layout": "classic",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 382,
+      "value": 372,
       "rank": "A",
-      "percentile": 0.9067257351557529
+      "percentile": 0.9038286606763567
     },
     {
       "code": "AGI",
@@ -83,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 382
+      "value": 372
     },
     {
       "id": "unbroken",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 0,
@@ -487,11 +492,6 @@
         "date": "2026-10-09",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-08",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 5,
@@ -514,5 +514,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-21T23:32:55.121Z"
+  "syncedAt": "2026-12-22T21:55:06.662Z"
 }
