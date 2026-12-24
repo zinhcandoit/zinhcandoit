@@ -62,13 +62,6 @@
       "from": "SSS",
       "to": "SS",
       "at": "2026-12-21T23:32:55.121Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "SS",
-      "to": "SSS",
-      "at": "2026-12-16T23:25:34.502Z"
     }
   ],
   "achievements": [
@@ -200,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 0,
@@ -494,11 +492,6 @@
         "date": "2026-10-11",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 5,
@@ -521,5 +514,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-23T21:54:44.636Z"
+  "syncedAt": "2026-12-24T21:57:28.477Z"
 }
