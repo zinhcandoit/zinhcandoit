@@ -48,15 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "veteran",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-23T21:54:44.636Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-30",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-29",
         "cleared": 0,
@@ -480,11 +477,6 @@
         "date": "2026-10-17",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-16",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 5,
@@ -507,5 +499,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-29T22:41:20.426Z"
+  "syncedAt": "2026-12-30T23:52:39.547Z"
 }
